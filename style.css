@@ -82,4 +82,4 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue)}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .hint{font-size:12.5px;color:var(--muted);margin-top:6px}
 .form-note{background:#fff7f7;border:1px solid #ffd9db;border-radius:12px;padding:16px 18px;font-size:13.5px;color:#8a1a22;margin-top:8px}
-@media(max-width:820px){.hero,.two,.contact-band,.grid,.row2{grid-template-columns:1fr}.herocard{order:-1}nav a{margin-left:0;margin-right:14px}nav #navlink-areas,nav #navlink-why{display:none}}
+@media(max-width:820px){.hero,.two,.contact-band,.grid,.row2{grid-template-columns:1fr}.herocard{order:-1}.bar{flex-wrap:wrap;gap:12px;padding:14px 0}nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;width:100%}nav a{margin:0;font-size:14px}nav a.cta-link{padding:9px 14px}}
