@@ -4,7 +4,7 @@
 
 backend:
   name: turbo-github
-  turbo_site_id: PASTE-YOUR-TURBO-SITE-ID
+  turbo_site_id: 466b0997-709a-4d65-b4dd-af32972e9aa4
   branch: main
 
 media_folder: "uploads"
