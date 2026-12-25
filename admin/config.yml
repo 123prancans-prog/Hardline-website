@@ -1,0 +1,104 @@
+# HARDLINE site editor (Decap CMS)
+# Login runs through Decap Turbo. Paste the site ID from your Turbo dashboard
+# (Overview tab) into turbo_site_id below.
+
+backend:
+  name: turbo-github
+  turbo_site_id: PASTE-YOUR-TURBO-SITE-ID
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: pages
+    label: "Main pages"
+    files:
+      - name: home
+        label: "Home page"
+        file: index.html
+        fields:
+          - { name: base, label: "Link prefix (leave empty)", widget: hidden, default: "" }
+          - { name: title_tag, label: "Browser title / SEO title", widget: string }
+          - { name: description, label: "SEO description", widget: text }
+          - { name: hero_kicker, label: "Hero kicker", widget: string }
+          - { name: hero_title, label: "Hero headline (HTML allowed)", widget: string }
+          - { name: hero_lead, label: "Hero paragraph", widget: text }
+          - { name: card_kicker, label: "Card kicker", widget: string }
+          - { name: card_list, label: "Card list", widget: list }
+          - { name: services_title, label: "Services heading", widget: string }
+          - { name: services_lede, label: "Services intro", widget: text }
+          - { name: why_title, label: "Why us heading", widget: string }
+          - { name: why_lede, label: "Why us intro", widget: text }
+          - name: why_cards
+            label: "Why us cards"
+            widget: list
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: text }
+          - { name: work_title, label: "Recent work heading", widget: string }
+          - { name: work_lede, label: "Recent work intro", widget: text }
+          - { name: work_image, label: "Recent work photo", widget: image, required: true }
+          - { name: work_alt, label: "Photo description for Google/screen readers", widget: string }
+          - { name: work_caption, label: "Photo caption", widget: text }
+          - { name: cta_title, label: "Contact heading", widget: string }
+          - { name: cta_text, label: "Contact text", widget: text }
+          - { name: areas_title, label: "Areas heading", widget: string }
+          - { name: areas_lede, label: "Areas intro", widget: text }
+          - { name: areas, label: "Areas we cover", widget: list }
+      - name: quote
+        label: "Quote page"
+        file: quote.html
+        fields:
+          - { name: base, label: "Link prefix (leave empty)", widget: hidden, default: "" }
+          - { name: title_tag, label: "Browser title / SEO title", widget: string }
+          - { name: description, label: "SEO description", widget: text }
+          - { name: kicker, label: "Kicker", widget: string }
+          - { name: h1, label: "Page heading", widget: string }
+          - { name: intro, label: "Intro paragraph", widget: text }
+          - { name: steps_title, label: "How it works heading", widget: string }
+          - name: steps
+            label: "How it works steps"
+            widget: list
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: text }
+          - { name: side_title, label: "Side box heading", widget: string }
+          - { name: side_text, label: "Side box text", widget: text }
+
+  - name: services
+    label: "Service pages"
+    folder: services
+    extension: html
+    format: yaml-frontmatter
+    frontmatter_delimiter: ["---", "---"]
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { name: layout, label: "Layout", widget: hidden, default: service }
+      - { name: base, label: "Link prefix", widget: hidden, default: "../" }
+      - { name: title_tag, label: "Browser title / SEO title", widget: string }
+      - { name: description, label: "SEO description", widget: text }
+      - { name: service_key, label: "Service key (matches the service list)", widget: string }
+      - { name: h1, label: "Page heading", widget: string }
+      - { name: intro, label: "Intro paragraph", widget: text }
+      - { name: checks_title, label: "What's included heading", widget: string, default: "What's included" }
+      - { name: checks, label: "What's included", widget: list }
+      - { name: side_title, label: "Side box heading", widget: string }
+      - { name: side_text, label: "Side box text", widget: text }
+
+  - name: settings
+    label: "Site settings"
+    files:
+      - name: services_list
+        label: "Service cards (home page and service pages)"
+        file: _data/services.yml
+        fields:
+          - name: services
+            label: Services
+            widget: list
+            fields:
+              - { name: key, label: "Page file name (no .html)", widget: string }
+              - { name: name, label: Name, widget: string }
+              - { name: blurb, label: One-line description, widget: text }
+              - { name: icon, label: "Icon (drop, window, up, circle, wrench, sun)", widget: string, default: drop }

@@ -1,0 +1,27 @@
+services:
+# The cards on the home page and the "Other services" strip on each service page.
+# Add a new service by copying a block, then create its page in the services folder.
+  - key: pressure-washing
+    name: Pressure washing
+    blurb: Car parks, walkways, loading bays and facades brought back to standard.
+    icon: drop
+  - key: window-cleaning
+    name: Window & glazing cleaning
+    blurb: Commercial glazing, frames and shopfronts on a schedule that suits you.
+    icon: window
+  - key: high-level-cleaning
+    name: High-level cleaning
+    blurb: Gutters, canopies, signage and hard-to-reach areas, safely.
+    icon: up
+  - key: confined-space-cleaning
+    name: Confined-space cleaning
+    blurb: Basic confined-space cleaning one trained operator can handle.
+    icon: circle
+  - key: site-maintenance
+    name: Site maintenance
+    blurb: Routine upkeep and reactive fixes that keep a site running.
+    icon: wrench
+  - key: specialist-cleaning
+    name: Specialist cleaning
+    blurb: Solar panels, cladding and roof cleaning. The awkward jobs.
+    icon: sun

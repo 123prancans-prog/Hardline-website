@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<section class="sp-hero"><div class="wrap">
+<div class="crumb"><a href="{{ page.base }}index.html">Home</a> / <a href="{{ page.base }}index.html#services">Services</a> / {{ page.h1 }}</div>
+<div class="kicker">Commercial &middot; Industrial &middot; Specialist</div>
+<h1>{{ page.h1 }}</h1>
+<p>{{ page.intro }}</p>
+</div></section>
+<section><div class="wrap two">
+<div><h2>{{ page.checks_title }}</h2><ul class="checks">{% for c in page.checks %}<li>{{ c }}</li>{% endfor %}</ul></div>
+<div class="side"><h3>{{ page.side_title }}</h3><p>{{ page.side_text }}</p>
+<a class="btn primary" href="{{ page.base }}quote.html">Request a quote</a>
+<a class="btn wa" href="https://wa.me/447477787229">WhatsApp us</a>
+<a class="btn outline" href="tel:+447477787229">Call 07477 787229</a></div>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>Other services</h2><p class="lede">One team for the whole site, inside and out.</p>
+<div class="grid">{% for s in site.data.services.services %}{% unless s.key == page.service_key %}{% include service-card.html card=s %}{% endunless %}{% endfor %}<a class="card" href="{{ page.base }}quote.html"><div class="ico">&#10003;</div><h3>Something else?</h3><p>Not sure which service fits, or need a mix across one site. Tell us and we'll advise.</p><span class="more">Request a quote &rarr;</span></a></div>
+</div></section>

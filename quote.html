@@ -1,76 +1,21 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HARDLINE | Get a free quote</title><meta name="description" content="Request a free walkthrough and fixed quote from HARDLINE."><link rel="stylesheet" href="style.css">
-</head><body>
-<header><div class="wrap bar">
-<a class="lockup" href="index.html">HARD<span class="red">LINE</span><small>CLEANING &amp; MAINTENANCE</small></a>
-<nav><a href="index.html#services">Services</a><a href="index.html#why" id="navlink-why">Why us</a><a href="index.html#areas" id="navlink-areas">Areas</a><a href="quote.html" class="cta-link">Get a quote</a></nav>
-</div></header>
-<section class="sp-hero"><div class="wrap">
-<div class="crumb"><a href="index.html">Home</a> / Get a quote</div>
-<div class="kicker">Free &middot; No obligation</div>
-<h1>Get a free walkthrough and a fixed quote</h1>
-<p>Fill this in, or just ring us. We'll arrange a look at your site and send a clear written price.</p>
-</div></section>
-<section><div class="wrap two" style="grid-template-columns:1.05fr .95fr">
-<div>
-<h2>Tell us about the site</h2>
-<div class="form-card">
-<form id="qform" onsubmit="return sendQuote(event)">
-<div class="row2">
-<div class="field"><label for="biz">Business name</label><input id="biz" required placeholder="e.g. Marshside Motors"></div>
-<div class="field"><label for="name">Your name</label><input id="name" required placeholder="Your name"></div>
-</div>
-<div class="row2">
-<div class="field"><label for="phone">Phone</label><input id="phone" required placeholder="Best number to reach you"></div>
-<div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="you@company.co.uk"></div>
-</div>
-<div class="field"><label for="addr">Site address</label><input id="addr" required placeholder="Where is the work?"></div>
-<div class="field"><label for="service">What do you need?</label><select id="service"><option>Not sure yet, please advise</option><option>Pressure washing</option><option>Window &amp;amp; glazing cleaning</option><option>High-level cleaning</option><option>Confined-space cleaning</option><option>Site maintenance</option><option>Specialist cleaning</option></select></div>
-<div class="field"><label for="notes">Anything else?</label><textarea id="notes" rows="4" placeholder="Size of site, how often, access notes, deadlines..."></textarea></div>
-<div class="field"><label>How should we get back to you?</label>
-<select id="pref"><option>Phone call</option><option>WhatsApp</option><option>Email</option></select></div>
-<button class="btn primary" type="submit" style="width:100%;border:0;cursor:pointer">Send my request</button>
-<div class="hint">This opens your own email or WhatsApp app with the details filled in, so nothing gets lost and no data sits on this website.</div>
-</form>
-</div>
-</div>
-<div>
-<h2>How it works</h2>
-<ul class="checks steps">
-<li><strong>1. You send this.</strong> It lands with us by email or WhatsApp, whichever you picked.</li>
-<li><strong>2. We call you back.</strong> Usually same working day, to book a walkthrough at a time that suits.</li>
-<li><strong>3. Free walkthrough.</strong> We come to the site, look at the actual job and take any measurements or photos.</li>
-<li><strong>4. Fixed written quote.</strong> A clear price, no obligation, no long tie-in. You decide from there.</li>
-</ul>
-<div class="side" style="margin-top:26px">
-<h3>Rather just talk?</h3>
-<p>Ring or WhatsApp and you'll get a person, not a phone tree.</p>
-<a class="btn primary" href="tel:+447477787229">Call 07477 787229</a>
-<a class="btn wa" href="https://wa.me/447477787229">WhatsApp us</a>
-</div>
-</div>
-</div></section>
-<script>
-function sendQuote(e){
- e.preventDefault();
- var g=function(id){return document.getElementById(id).value;};
- var t="Quote request - HARDLINE%0A%0A"+
-  "Business: "+encodeURIComponent(g('biz'))+"%0A"+
-  "Name: "+encodeURIComponent(g('name'))+"%0A"+
-  "Phone: "+encodeURIComponent(g('phone'))+"%0A"+
-  "Email: "+encodeURIComponent(g('email'))+"%0A"+
-  "Site: "+encodeURIComponent(g('addr'))+"%0A"+
-  "Service: "+encodeURIComponent(g('service'))+"%0A"+
-  "Notes: "+encodeURIComponent(g('notes'))+"%0A"+
-  "Preferred contact: "+encodeURIComponent(g('pref'));
- var pref=g('pref');
- if(pref==='WhatsApp'){window.location.href="https://wa.me/447477787229?text="+t;}
- else if(pref==='Email'){window.location.href="mailto:info@hardlinecleaning.co.uk?subject=Quote%20request%20-%20"+encodeURIComponent(g('biz'))+"&body="+t;}
- else{window.location.href="tel:+447477787229";}
- return false;
-}
-</script><footer><div class="wrap">
-<div class="lockup" style="font-size:17px">HARD<span class="red">LINE</span></div>
-<div>Commercial cleaning &amp; maintenance &middot; Southport &middot; info@hardlinecleaning.co.uk &middot; 07477 787229</div>
-<div style="margin-top:6px;font-size:13px;opacity:.75">Registered lower tier waste carrier &middot; CBDL675289</div></div></footer></body></html>
+---
+layout: quote
+base: ""
+title_tag: "HARDLINE | Get a free quote"
+description: "Request a free walkthrough and fixed quote from HARDLINE."
+kicker: "Free &middot; No obligation"
+h1: "Get a free walkthrough and a fixed quote"
+intro: "Fill this in, or just ring us. We'll arrange a look at your site and send a clear written price."
+steps_title: "How it works"
+steps:
+  - title: "1. You send this."
+    text: "It lands with us by email or WhatsApp, whichever you picked."
+  - title: "2. We call you back."
+    text: "Usually same working day, to book a walkthrough at a time that suits."
+  - title: "3. Free walkthrough."
+    text: "We come to the site, look at the actual job and take any measurements or photos."
+  - title: "4. Fixed written quote."
+    text: "A clear price, no obligation, no long tie-in. You decide from there."
+side_title: "Rather just talk?"
+side_text: "Ring or WhatsApp and you'll get a person, not a phone tree."
+---

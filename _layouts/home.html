@@ -1,0 +1,47 @@
+---
+layout: default
+---
+<div class="wrap hero"><div>
+<div class="kicker">{{ page.hero_kicker }}</div>
+<h1>{{ page.hero_title }}</h1>
+<p>{{ page.hero_lead }}</p>
+<div class="cta"><a class="btn primary" href="quote.html">Book a free walkthrough</a><a class="btn outline" href="tel:+447477787229">Call 07477 787229</a></div>
+</div><div class="herocard"><div class="herocard-in">
+<div class="herocard-kick">{{ page.card_kicker }}</div>
+<div class="herocard-mark">HARD<span>LINE</span></div>
+<div class="herocard-sub">COMMERCIAL &middot; INDUSTRIAL &middot; SPECIALIST</div>
+<div class="herocard-rule"></div>
+<ul class="herocard-list">{% for item in page.card_list %}<li>{{ item }}</li>{% endfor %}</ul>
+</div></div></div>
+
+<section class="band" id="services"><div class="wrap">
+<h2>{{ page.services_title }}</h2><p class="lede">{{ page.services_lede }}</p>
+<div class="grid">{% for s in site.data.services.services %}{% include service-card.html card=s %}{% endfor %}</div>
+</div></section>
+
+<section class="why" id="why"><div class="wrap">
+<h2>{{ page.why_title }}</h2><p class="lede">{{ page.why_lede }}</p>
+<div class="grid">
+{% for c in page.why_cards %}<div class="card"><h3>{{ c.title }}</h3><p>{{ c.text }}</p></div>
+{% endfor %}</div></div></section>
+
+<section class="band" id="work" style="background:#fff"><div class="wrap">
+<h2>{{ page.work_title }}</h2><p class="lede">{{ page.work_lede }}</p>
+<figure style="margin:0"><img src="{{ page.work_image }}" alt="{{ page.work_alt }}" loading="lazy" style="width:100%;height:440px;object-fit:cover;object-position:50% 62%;border-radius:12px;display:block;border:1px solid var(--line,#e6e9ee)"><figcaption style="margin-top:10px;color:#5a6672;font-size:14px">{{ page.work_caption }}</figcaption></figure>
+</div></section>
+
+<section class="band" style="border-top:0;padding-top:0;background:#fff"><div class="wrap" style="padding-top:0">
+<div class="contact-band"><div>
+<h2>{{ page.cta_title }}</h2>
+<p>{{ page.cta_text }}</p>
+<div class="cta" style="margin-top:26px"><a class="btn primary" href="quote.html">Request a quote</a><a class="btn wa" href="https://wa.me/447477787229">WhatsApp</a></div>
+</div><ul class="contact">
+<li><strong>EMAIL</strong><a href="mailto:info@hardlinecleaning.co.uk">info@hardlinecleaning.co.uk</a></li>
+<li><strong>PHONE</strong><a href="tel:+447477787229">07477 787229</a></li>
+<li><strong>INSTAGRAM</strong><a href="https://instagram.com/hardline_cleaning">@hardline_cleaning</a></li>
+</ul></div></div></section>
+
+<section class="band" id="areas"><div class="wrap">
+<h2>{{ page.areas_title }}</h2><p class="lede">{{ page.areas_lede }}</p>
+<div class="areas">{% for a in page.areas %}<span>{{ a }}</span>{% endfor %}</div>
+</div></section>

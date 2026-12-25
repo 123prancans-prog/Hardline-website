@@ -1,0 +1,7 @@
+# Site settings for the HARDLINE website.
+# The pages are built from _layouts plus the settings at the top of each page file.
+title: HARDLINE Cleaning & Maintenance
+description: Commercial cleaning and maintenance in Southport and the North West.
+exclude:
+  - README.md
+  - CNAME.custom
