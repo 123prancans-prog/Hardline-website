@@ -6,11 +6,17 @@ layout: default
 <h1>{{ page.hero_title }}</h1>
 <p>{{ page.hero_lead }}</p>
 <div class="cta"><a class="btn primary" href="quote.html">Book a free walkthrough</a><a class="btn ghost" href="tel:+447477787229">Call 07477 787229</a></div>
+<div class="hero-proof"><span><b>Fully insured</b> &pound;5m public liability</span><span><b>5.0</b> rated on Google</span><span><b>Free</b> no-obligation quotes</span><span><b>Southport</b> based and local</span></div>
 </div></div></section>
 
-<section class="band" id="services"><div class="wrap">
-<h2>{{ page.services_title }}</h2><p class="lede">{{ page.services_lede }}</p>
-<div class="grid">{% for s in site.data.services.services %}{% include service-card.html card=s %}{% endfor %}</div>
+<section class="band" id="services"><div class="wrap svcs-wrap">
+<div class="svcs-head">
+<div class="kicker">{{ site.data.services.services | size }} services</div>
+<h2>{{ page.services_title }}</h2>
+<p class="lede">{{ page.services_lede }}</p>
+<a class="svcs-link" href="{{ page.base }}quote.html">Not sure what you need? Ask &rarr;</a>
+</div>
+<ul class="svcs">{% for s in site.data.services.services %}<li><a class="svc" href="{{ page.base }}services/{{ s.key }}.html"><span class="svc-n">0{{ forloop.index }}</span><span class="svc-body"><span class="svc-name">{{ s.name }}</span><span class="svc-blurb">{{ s.blurb }}</span></span><span class="svc-ar">&rarr;</span></a></li>{% endfor %}</ul>
 </div></section>
 
 <section class="why" id="why"><div class="wrap">
