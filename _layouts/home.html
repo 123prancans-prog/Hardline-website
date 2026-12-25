@@ -1,18 +1,12 @@
 ---
 layout: default
 ---
-<div class="wrap hero"><div>
+<section class="hero"{% if page.hero_image %} style="background-image:linear-gradient(90deg,rgba(7,16,31,.92) 0%,rgba(7,16,31,.82) 42%,rgba(7,16,31,.30) 100%),url('{{ page.base }}{{ page.hero_image }}')"{% endif %}><div class="wrap"><div class="hero-in">
 <div class="kicker">{{ page.hero_kicker }}</div>
 <h1>{{ page.hero_title }}</h1>
 <p>{{ page.hero_lead }}</p>
-<div class="cta"><a class="btn primary" href="quote.html">Book a free walkthrough</a><a class="btn outline" href="tel:+447477787229">Call 07477 787229</a></div>
-</div><div class="herocard"><div class="herocard-in">
-<div class="herocard-kick">{{ page.card_kicker }}</div>
-<div class="herocard-mark">HARD<span>LINE</span></div>
-<div class="herocard-sub">COMMERCIAL &middot; INDUSTRIAL &middot; SPECIALIST</div>
-<div class="herocard-rule"></div>
-<ul class="herocard-list">{% for item in page.card_list %}<li>{{ item }}</li>{% endfor %}</ul>
-</div></div></div>
+<div class="cta"><a class="btn primary" href="quote.html">Book a free walkthrough</a><a class="btn ghost" href="tel:+447477787229">Call 07477 787229</a></div>
+</div></div></section>
 
 <section class="band" id="services"><div class="wrap">
 <h2>{{ page.services_title }}</h2><p class="lede">{{ page.services_lede }}</p>
